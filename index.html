@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator - Glassmorphism Design</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>Modern Calculator</h1>
+            <p class="subtitle">Glassmorphism Design with Dark Mode</p>
+        </header>
+
+        <!-- Main Calculator Section -->
+        <main class="calculator-wrapper">
+            <!-- Calculator Display -->
+            <div class="calculator">
+                <div class="display-container">
+                    <div class="previous-operand" id="previousOperand"></div>
+                    <div class="current-operand" id="currentOperand">0</div>
+                </div>
+
+                <!-- Calculator Buttons Grid -->
+                <div class="buttons-grid">
+                    <!-- Row 1: Utility Buttons -->
+                    <button class="btn btn-utility" data-action="clear">AC</button>
+                    <button class="btn btn-utility" data-action="delete">DEL</button>
+                    <button class="btn btn-utility" data-action="percent">%</button>
+                    <button class="btn btn-operator" data-operator="÷">÷</button>
+
+                    <!-- Row 2: Numbers and Operators -->
+                    <button class="btn btn-number" data-number="7">7</button>
+                    <button class="btn btn-number" data-number="8">8</button>
+                    <button class="btn btn-number" data-number="9">9</button>
+                    <button class="btn btn-operator" data-operator="×">×</button>
+
+                    <!-- Row 3: Numbers and Operators -->
+                    <button class="btn btn-number" data-number="4">4</button>
+                    <button class="btn btn-number" data-number="5">5</button>
+                    <button class="btn btn-number" data-number="6">6</button>
+                    <button class="btn btn-operator" data-operator="-">-</button>
+
+                    <!-- Row 4: Numbers and Operators -->
+                    <button class="btn btn-number" data-number="1">1</button>
+                    <button class="btn btn-number" data-number="2">2</button>
+                    <button class="btn btn-number" data-number="3">3</button>
+                    <button class="btn btn-operator" data-operator="+">+</button>
+
+                    <!-- Row 5: Zero and Decimal -->
+                    <button class="btn btn-number btn-zero" data-number="0">0</button>
+                    <button class="btn btn-number" data-number=".">.</button>
+                    <button class="btn btn-equals" data-action="equals">=</button>
+                </div>
+            </div>
+
+            <!-- Calculation History Panel -->
+            <div class="history-panel">
+                <div class="history-header">
+                    <h3>History</h3>
+                    <button class="clear-history-btn" id="clearHistoryBtn" aria-label="Clear history">
+                        <span>🗑️</span>
+                    </button>
+                </div>
+                <div class="history-list" id="historyList">
+                    <p class="history-empty">No calculations yet</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Demo Section -->
+        <section class="demo-section">
+            <h2>How to Use</h2>
+            <div class="demo-grid">
+                <div class="demo-card">
+                    <div class="demo-icon">🖱️</div>
+                    <h4>Click Buttons</h4>
+                    <p>Click number and operator buttons to perform calculations</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-icon">⌨️</div>
+                    <h4>Keyboard Support</h4>
+                    <p>Use your keyboard: numbers, +, -, *, /, ., Enter for =, Backspace for DEL</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-icon">🌙</div>
+                    <h4>Dark Mode</h4>
+                    <p>Toggle between light and dark themes for comfortable viewing</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-icon">📊</div>
+                    <h4>History Tracking</h4>
+                    <p>All calculations are saved in the history panel for reference</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <h2>Features</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Basic arithmetic operations (+, -, ×, ÷)</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Percentage calculations</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Decimal number support</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Clear and delete functionality</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Keyboard input support</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Calculation history tracking</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Dark mode toggle</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-check">✓</span>
+                    <span>Fully responsive design</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="calculator.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
